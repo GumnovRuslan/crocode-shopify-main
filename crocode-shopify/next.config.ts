@@ -52,9 +52,6 @@ const nextConfig: NextConfig = {
       { source: "/blog/migracja-z-woocommerce-do-shopify", destination: "/blog/woocommerce-to-shopify-migration", permanent },
       { source: "/blog/migracja-z-wordpress-do-shopify", destination: "/blog/wordpress-to-shopify-migration-guide", permanent },
 
-      // Polish and English project slugs are identical; preserve every segment
-      // so all current and future Polish project URLs remain covered.
-      { source: "/nasze-realizacje/:path+", destination: "/our-work/:path+", permanent },
     ];
   },
   images: {
