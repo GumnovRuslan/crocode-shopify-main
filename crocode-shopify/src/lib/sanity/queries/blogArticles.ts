@@ -20,6 +20,14 @@ export const getBlogArticles = () => /* groq */ `
   }
 `;
 
+// Kept separate from the card query so the sitemap only downloads the data it needs.
+// Every newly published English article with a slug is returned automatically.
+export const getBlogArticleSlugs = () => /* groq */ `
+  *[${publishedArticles}] | order(slug.current asc) {
+    slug {current}
+  }
+`;
+
 export const getBlogArticleBySlug = () => /* groq */ `
   *[${publishedArticles} && slug.current == $slug][0] {
     ${articleFields},
