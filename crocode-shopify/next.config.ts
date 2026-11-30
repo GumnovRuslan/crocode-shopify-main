@@ -47,6 +47,11 @@ const nextConfig: NextConfig = {
       { source: "/uslugi/seo-shopify", destination: "/services/shopify-seo-services", permanent },
       { source: "/uslugi/tworzenie-aplikacji-shopify", destination: "/services/shopify-app-development", permanent },
 
+      { source: "/blog/import-bloga-wordpress-do-shopify", destination: "/blog/import-wordpress-blog-to-shopify", permanent },
+      { source: "/blog/migracja-z-magento-do-shopify", destination: "/blog/magento-to-shopify-migration", permanent },
+      { source: "/blog/migracja-z-woocommerce-do-shopify", destination: "/blog/woocommerce-to-shopify-migration", permanent },
+      { source: "/blog/migracja-z-wordpress-do-shopify", destination: "/blog/wordpress-to-shopify-migration-guide", permanent },
+
       // Polish and English project slugs are identical; preserve every segment
       // so all current and future Polish project URLs remain covered.
       { source: "/nasze-realizacje/:path+", destination: "/our-work/:path+", permanent },
